@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>แดชบอร์ด - Lomnao</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="loadDashboard()">
+  <div class="overlay">
+    <div class="card">
+      <h1 id="welcome"></h1>
+      <div class="points-box">
+        💰 พ้อยของคุณ: <span id="points">0</span> พ้อย
+      </div>
+
+      <button class="btn btn-primary" onclick="randomAccount()">🎲 สุ่มไอดี (39 พ้อย)</button>
+      <p id="msg"></p>
+
+      <a href="https://www.facebook.com/share/17gKZVgq3w/" class="btn btn-warning" target="_blank">
+        ติดต่อแอดมินเพื่อเติมพ้อย
+      </a>
+
+      <button class="btn btn-danger" onclick="logout()">ออกจากระบบ</button>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

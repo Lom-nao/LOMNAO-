@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>หลังบ้านแอดมิน - Lomnao</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="overlay">
+    <div class="card">
+      <h1>🔐 หลังบ้านแอดมิน</h1>
+
+      <input id="adminUser" placeholder="ชื่อผู้ใช้แอดมิน" />
+      <input id="adminPass" type="password" placeholder="รหัสผ่าน" />
+      <button class="btn btn-danger" onclick="adminLogin()">เข้าสู่ระบบ</button>
+      <p id="adminMsg"></p>
+
+      <div id="adminPanel" style="display:none;">
+        <h2>➕ เติมพ้อยให้ลูกค้า</h2>
+        <input id="targetUser" placeholder="ชื่อผู้ใช้ลูกค้า" />
+        <input id="addPoints" type="number" placeholder="จำนวนพ้อย" />
+        <button class="btn btn-warning" onclick="addPoints()">เติมพ้อย</button>
+
+        <h3>📋 รายชื่อผู้ใช้</h3>
+        <ul id="userList"></ul>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
